@@ -87,8 +87,6 @@ The project was tested locally for customer registration,
 JWT login, inventory creation, order placement, stock reduction,
 order status updates and frontend compilation.
 
-## Project Status
-
-Functional local portfolio demonstration.
-Automated regression testing and production deployment remain pending.
+## Project Status##
+PharmaConnect is a fully functional full-stack portfolio application demonstrating RESTful API development, JWT-based authentication, role-based access control, medicine inventory management, and customer order processing. Core workflows have been implemented and validated in a local development environment. Future enhancements include comprehensive automated testing, cloud deployment, production-grade security hardening, and scalability optimization.
 
