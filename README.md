@@ -92,5 +92,3 @@ order status updates and frontend compilation.
 Functional local portfolio demonstration.
 Automated regression testing and production deployment remain pending.
 
-This application is not intended for real medicine dispensing,
-real patient data or medical advice.
