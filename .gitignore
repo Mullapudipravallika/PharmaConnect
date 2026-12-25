@@ -1,0 +1,23 @@
+# Java build files
+target/
+*.class
+
+# React dependencies and build
+node_modules/
+dist/
+
+# Private configuration
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Logs and local files
+*.log
+startup-error.txt
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+*.iml
